@@ -1,0 +1,297 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #f8fafc);
+    color: #334155;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+
+/* HEADER */
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 45px;
+    color: white;
+    background: linear-gradient(135deg, #1d4ed8, #2563eb, #3b82f6);
+}
+
+.foto {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.header h1 {
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.profesi {
+    font-size: 18px;
+    margin-bottom: 10px;
+    opacity: 0.95;
+}
+
+
+/* SECTION */
+
+section {
+    padding: 30px 45px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+section h2 {
+    color: #2563eb;
+    font-size: 26px;
+    margin-bottom: 18px;
+    position: relative;
+}
+
+section h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 4px;
+    background: #2563eb;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+section p {
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+strong {
+    color: #1e40af;
+}
+
+
+/* BIODATA */
+
+.biodata {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.biodata div {
+    background: #f8fafc;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 4px solid #2563eb;
+}
+
+.biodata strong {
+    display: block;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.biodata span {
+    font-weight: bold;
+    color: #1e293b;
+}
+
+
+/* CARD */
+
+.card {
+    background: #f8fafc;
+    padding: 22px;
+    border-radius: 12px;
+    border-left: 5px solid #2563eb;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.12);
+}
+
+.card h3 {
+    color: #1e40af;
+    margin-bottom: 8px;
+}
+
+
+/* HOBI */
+
+.hobi {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.hobi-card {
+    padding: 25px;
+    text-align: center;
+    background: #eff6ff;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.hobi-card:hover {
+    transform: translateY(-5px);
+    background: #dbeafe;
+}
+
+.hobi-card span {
+    font-size: 45px;
+}
+
+.hobi-card h3 {
+    color: #1d4ed8;
+    margin: 5px 0;
+}
+
+
+/* SKILLS */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    background: #2563eb;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.skills span:hover {
+    background: #1e40af;
+    transform: translateY(-2px);
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #1e293b;
+    color: white;
+}
+
+footer p {
+    margin: 3px;
+}
+
+
+/* RESPONSIVE HP */
+
+@media (max-width: 650px) {
+
+    .container {
+        margin: 10px;
+        border-radius: 15px;
+    }
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .header h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 25px 20px;
+    }
+
+    .biodata,
+    .hobi {
+        grid-template-columns: 1fr;
+    }
+
+    .foto {
+        width: 130px;
+        height: 130px;
+    }
+}
+/* PENGALAMAN PKL */
+
+.pkl-card {
+    position: relative;
+}
+
+.pkl-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.pkl-header h3 {
+    font-size: 22px;
+    color: #1e40af;
+    margin-bottom: 3px;
+}
+
+.posisi {
+    color: #64748b;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.badge {
+    background: #2563eb;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.pkl-card h4 {
+    color: #2563eb;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.pengalaman-list {
+    padding-left: 22px;
+}
+
+.pengalaman-list li {
+    margin-bottom: 8px;
+    color: #475569;
+}
+
+@media (max-width: 600px) {
+    .pkl-header {
+        flex-direction: column;
+    }
+
+    .badge {
+        align-self: flex-start;
+    }
+}
